@@ -1,0 +1,15 @@
+/Users/archiegallagher/PersonalFinanceTracker/bin/Debug/net9.0/PersonalFinanceTracker
+/Users/archiegallagher/PersonalFinanceTracker/bin/Debug/net9.0/PersonalFinanceTracker.deps.json
+/Users/archiegallagher/PersonalFinanceTracker/bin/Debug/net9.0/PersonalFinanceTracker.runtimeconfig.json
+/Users/archiegallagher/PersonalFinanceTracker/bin/Debug/net9.0/PersonalFinanceTracker.dll
+/Users/archiegallagher/PersonalFinanceTracker/bin/Debug/net9.0/PersonalFinanceTracker.pdb
+/Users/archiegallagher/PersonalFinanceTracker/obj/Debug/net9.0/PersonalFinanceTracker.GeneratedMSBuildEditorConfig.editorconfig
+/Users/archiegallagher/PersonalFinanceTracker/obj/Debug/net9.0/PersonalFinanceTracker.AssemblyInfoInputs.cache
+/Users/archiegallagher/PersonalFinanceTracker/obj/Debug/net9.0/PersonalFinanceTracker.AssemblyInfo.cs
+/Users/archiegallagher/PersonalFinanceTracker/obj/Debug/net9.0/PersonalFinanceTracker.csproj.CoreCompileInputs.cache
+/Users/archiegallagher/PersonalFinanceTracker/obj/Debug/net9.0/PersonalFinanceTracker.sourcelink.json
+/Users/archiegallagher/PersonalFinanceTracker/obj/Debug/net9.0/PersonalFinanceTracker.dll
+/Users/archiegallagher/PersonalFinanceTracker/obj/Debug/net9.0/refint/PersonalFinanceTracker.dll
+/Users/archiegallagher/PersonalFinanceTracker/obj/Debug/net9.0/PersonalFinanceTracker.pdb
+/Users/archiegallagher/PersonalFinanceTracker/obj/Debug/net9.0/PersonalFinanceTracker.genruntimeconfig.cache
+/Users/archiegallagher/PersonalFinanceTracker/obj/Debug/net9.0/ref/PersonalFinanceTracker.dll

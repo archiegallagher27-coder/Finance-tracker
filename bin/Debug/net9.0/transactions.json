@@ -1,0 +1,18 @@
+[
+  {
+    "Id": 1,
+    "Amount": 74,
+    "Category": "Food",
+    "Description": "Bought food for a little",
+    "Date": "2025-11-24T00:00:00",
+    "IsIncome": false
+  },
+  {
+    "Id": 2,
+    "Amount": 75,
+    "Category": "weekly budget",
+    "Description": "parents sent me money for the week",
+    "Date": "2025-11-22T00:00:00",
+    "IsIncome": true
+  }
+]
